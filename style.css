@@ -1,0 +1,109 @@
+/* تنسيق عام للصفحة وخلفية متناسقة وهادئة */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px;
+  background-color: #0f172a; /* لون داكن عصري وفاخر */
+  color: #334155;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  margin: 0;
+}
+
+/* صندوق محلل الدرجات بتصميم بطاقة عصرية (Card) وزوايا دائرية */
+.analyzer-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  border-top: 5px solid #3b82f6; /* لمسة لونية جذابة للأعلى */
+}
+
+/* عنوان الصندوق */
+.analyzer-box h3 {
+  margin-top: 0;
+  color: #1e293b;
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* تنسيق النصوص التوضيحية للحقول */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #475569;
+  font-size: 14px;
+}
+
+/* تنسيق حقول الإدخال والأزرار */
+input,
+button {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* تنسيق حقول الإدخال */
+input {
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* تنسيق زر التحليل مع تأثير حركة عند المرور بالماوس */
+button {
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition:
+    opacity 0.2s ease,
+    transform 0.1s ease;
+  margin-top: 5px;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* صندوق عرض التقرير الناتج */
+.report {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  border-right: 4px solid #3b82f6; /* خط جانبي جمالي */
+  display: none;
+}
+
+.report h4 {
+  margin-top: 0;
+  color: #1e293b;
+}
+
+.report p {
+  margin: 8px 0;
+  font-size: 14px;
+}
